@@ -1,0 +1,9 @@
+body { background: #f4f6fb; }
+.pw-nav { background: linear-gradient(90deg, #0b3d91, #1565c0); }
+.card { border: 0; border-radius: .75rem; }
+.stat-card .stat-value { font-size: 1.8rem; font-weight: 700; color: #0b3d91; }
+.stat-card .stat-label { color: #6c757d; font-size: .85rem; text-transform: uppercase; letter-spacing: .04em; }
+.table th { white-space: nowrap; }
+.pw-ref { font-family: Consolas, monospace; font-size: 1.4rem; letter-spacing: .08em; }
+.invoice-box { max-width: 720px; margin: 0 auto; }
+@media print { .no-print { display: none !important; } body { background: #fff; } }
